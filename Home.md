@@ -11,5 +11,3 @@ O jogo seguirá as mesmas mecânicas e objetivos do jogo Proc Bubble Maze. Poré
 * pontos coletáveis que aumentam o score
 * power-ups (chances extras, recuperação de vida, invulnerabilidade temporária e boost de velocidade)
 * Armadilhas escondidas (tiles especiais que quando pisados pelo jogador podem ou não ativar uma armadilha que causa dano)
-
-Três novos objetos: power-up (vida extra), armadilha imóvel e pontos coletáveis (tesouros menores).
