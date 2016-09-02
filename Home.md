@@ -3,7 +3,7 @@ Welcome to the projetocos2016-Daniel_Nathalia_Renato wiki!
 **Projeto escolhido:** Proc Bubble Maze
 
 ## Temática
-Ajude um aventureiro a explorar uma tumba e encontrar um lendário tesouro, desviando de várias armadilhas e inimigos.
+Ajude um aventureiro a explorar uma tumba e encontrar um tesouros antigos, desviando de várias armadilhas e inimigos.
 
 ## Descrição
 O jogo seguirá as mesmas mecânicas e objetivos do jogo Proc Bubble Maze. Porém com features adicionais como:
